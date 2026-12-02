@@ -13,7 +13,6 @@ phases:
   pre_build:
     commands:
       - echo "Installing dependencies..."
-      - cd day-14/sample-node-app
       - npm install
   build:
     commands:
